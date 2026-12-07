@@ -125,7 +125,7 @@ img { max-width: 100%; display: block; }
 }
 .nav-links a:hover { color: var(--text); text-decoration: none; }
 .nav-links a.active { color: var(--text); }
-.nav-links a.active::after {
+.nav-links a.active:not(.nav-cta)::after {
   content: "";
   display: block;
   height: 2px;
@@ -142,7 +142,6 @@ img { max-width: 100%; display: block; }
   font-weight: 600;
 }
 .nav-cta:hover { filter: brightness(1.1); }
-.nav-cta.active::after { display: none; }
 
 /* Mobile hamburger toggle (hidden on desktop) */
 .nav-toggle {
