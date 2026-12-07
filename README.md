@@ -8,22 +8,35 @@
 
 ```
 broker-site/
-├── index.html          # 首页
+├── index.html          # 首页（英文，默认语言）
 ├── crm.html            # Broker CRM 产品页
 ├── bridge.html         # Liquidity Bridge 产品页
 ├── features.html       # 功能总览 / 对比表
 ├── contact.html        # 预约演示表单页（Formspree）
 ├── 404.html            # Cloudflare Pages 自定义 404
-├── sitemap.xml         # 站点地图（域名占位）
+├── sitemap.xml         # 站点地图（25 个 URL，含 hreflang 互链）
 ├── robots.txt          # 搜索引擎抓取规则（域名占位）
 ├── _headers            # 安全头 + 缓存策略（Cloudflare Pages 专用）
+├── zh/                 # 简体中文版（同样 5 个页面）
+├── es/                 # 西班牙语版
+├── ja/                 # 日语版
+├── ar/                 # 阿拉伯语版（RTL 从右到左）
 └── assets/
-    ├── style.css       # 全站共享样式
+    ├── style.css       # 全站共享样式（含语言切换器与 RTL 适配）
     ├── main.js         # 汉堡导航 + 表单校验/提交（原生 JS，无依赖）
     ├── favicon.svg     # 站点图标
     └── images/
         └── og-cover.jpg  # 社交分享封面（og:image）
 ```
+
+## 多语言说明
+
+- 5 个语言版本：英文（根目录）、`zh`、`es`、`ja`、`ar`，每语言 5 个页面完全独立，URL 形如 `/ja/crm.html`
+- 页面互链：每页 `<head>` 中都有全套 `hreflang` 标签（含 `x-default`），`sitemap.xml` 同步声明 alternates，搜索引擎可分别收录
+- 语言切换入口在**页脚**（`EN / 中文 / ES / 日本語 / العربية`），跳转到当前页对应的语言版本
+- 阿拉伯语页面 `<html lang="ar" dir="rtl">`，样式表中已针对 RTL 调整表格对齐与字距
+- 表单提示文案（发送中 / 成功 / 失败）通过表单 `data-msg-*` 属性区分语言，JS 读取后展示
+- 新增语言时：复制一个语言目录，改 `<html lang>`、页面文案与所有 `hreflang`/语言链接即可
 
 ## 本地预览
 
