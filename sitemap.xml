@@ -2,277 +2,277 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://www.novabridge.example/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/index.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/index.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/index.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/index.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/index.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/index.html" />
+    <loc>https://www.fxea.example/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/index.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/index.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/index.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/index.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/index.html" />
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/zh/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/index.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/index.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/index.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/index.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/index.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/index.html" />
+    <loc>https://www.fxea.example/zh/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/index.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/index.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/index.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/index.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/index.html" />
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/es/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/index.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/index.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/index.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/index.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/index.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/index.html" />
+    <loc>https://www.fxea.example/es/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/index.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/index.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/index.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/index.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/index.html" />
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/ja/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/index.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/index.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/index.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/index.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/index.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/index.html" />
+    <loc>https://www.fxea.example/ja/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/index.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/index.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/index.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/index.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/index.html" />
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/ar/index.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/index.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/index.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/index.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/index.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/index.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/index.html" />
+    <loc>https://www.fxea.example/ar/index.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/index.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/index.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/index.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/index.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/index.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/index.html" />
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/crm.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/crm.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/crm.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/crm.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/crm.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/crm.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/crm.html" />
+    <loc>https://www.fxea.example/crm.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/crm.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/crm.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/crm.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/crm.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/crm.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/crm.html" />
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/zh/crm.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/crm.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/crm.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/crm.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/crm.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/crm.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/crm.html" />
+    <loc>https://www.fxea.example/zh/crm.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/crm.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/crm.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/crm.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/crm.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/crm.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/crm.html" />
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/es/crm.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/crm.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/crm.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/crm.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/crm.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/crm.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/crm.html" />
+    <loc>https://www.fxea.example/es/crm.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/crm.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/crm.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/crm.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/crm.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/crm.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/crm.html" />
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/ja/crm.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/crm.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/crm.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/crm.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/crm.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/crm.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/crm.html" />
+    <loc>https://www.fxea.example/ja/crm.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/crm.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/crm.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/crm.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/crm.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/crm.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/crm.html" />
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/ar/crm.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/crm.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/crm.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/crm.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/crm.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/crm.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/crm.html" />
+    <loc>https://www.fxea.example/ar/crm.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/crm.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/crm.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/crm.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/crm.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/crm.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/crm.html" />
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/bridge.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/bridge.html" />
+    <loc>https://www.fxea.example/bridge.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/bridge.html" />
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/zh/bridge.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/bridge.html" />
+    <loc>https://www.fxea.example/zh/bridge.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/bridge.html" />
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/es/bridge.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/bridge.html" />
+    <loc>https://www.fxea.example/es/bridge.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/bridge.html" />
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/ja/bridge.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/bridge.html" />
+    <loc>https://www.fxea.example/ja/bridge.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/bridge.html" />
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/ar/bridge.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/bridge.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/bridge.html" />
+    <loc>https://www.fxea.example/ar/bridge.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/bridge.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/bridge.html" />
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/features.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/features.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/features.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/features.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/features.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/features.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/features.html" />
+    <loc>https://www.fxea.example/features.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/features.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/features.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/features.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/features.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/features.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/features.html" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/zh/features.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/features.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/features.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/features.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/features.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/features.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/features.html" />
+    <loc>https://www.fxea.example/zh/features.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/features.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/features.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/features.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/features.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/features.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/features.html" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/es/features.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/features.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/features.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/features.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/features.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/features.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/features.html" />
+    <loc>https://www.fxea.example/es/features.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/features.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/features.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/features.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/features.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/features.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/features.html" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/ja/features.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/features.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/features.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/features.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/features.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/features.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/features.html" />
+    <loc>https://www.fxea.example/ja/features.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/features.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/features.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/features.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/features.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/features.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/features.html" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/ar/features.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/features.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/features.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/features.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/features.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/features.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/features.html" />
+    <loc>https://www.fxea.example/ar/features.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/features.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/features.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/features.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/features.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/features.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/features.html" />
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/contact.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/contact.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/contact.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/contact.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/contact.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/contact.html" />
+    <loc>https://www.fxea.example/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/contact.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/contact.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/contact.html" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/zh/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/contact.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/contact.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/contact.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/contact.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/contact.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/contact.html" />
+    <loc>https://www.fxea.example/zh/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/contact.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/contact.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/contact.html" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/es/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/contact.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/contact.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/contact.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/contact.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/contact.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/contact.html" />
+    <loc>https://www.fxea.example/es/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/contact.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/contact.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/contact.html" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/ja/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/contact.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/contact.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/contact.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/contact.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/contact.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/contact.html" />
+    <loc>https://www.fxea.example/ja/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/contact.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/contact.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/contact.html" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://www.novabridge.example/ar/contact.html</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.novabridge.example/contact.html" />
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.novabridge.example/zh/contact.html" />
-    <xhtml:link rel="alternate" hreflang="es" href="https://www.novabridge.example/es/contact.html" />
-    <xhtml:link rel="alternate" hreflang="ja" href="https://www.novabridge.example/ja/contact.html" />
-    <xhtml:link rel="alternate" hreflang="ar" href="https://www.novabridge.example/ar/contact.html" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.novabridge.example/contact.html" />
+    <loc>https://www.fxea.example/ar/contact.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.fxea.example/contact.html" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://www.fxea.example/zh/contact.html" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.fxea.example/es/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://www.fxea.example/ja/contact.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.fxea.example/ar/contact.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.fxea.example/contact.html" />
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

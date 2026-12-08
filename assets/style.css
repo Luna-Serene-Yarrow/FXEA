@@ -1,5 +1,5 @@
 /* ============================================
-   NovaBridge Tech — Shared Styles
+   FXEA — Shared Styles
    Pure static, no build step, Cloudflare Pages ready
    ============================================ */
 
@@ -112,6 +112,7 @@ img { max-width: 100%; display: block; }
   color: #04121a;
   font-size: 15px;
 }
+img.brand-mark { width: 38px; height: 38px; background: none; object-fit: cover; }
 
 .nav-links {
   display: flex;

@@ -1,4 +1,4 @@
-/* NovaBridge Tech — minimal site JS
+/* FXEA — minimal site JS
  * 1. Mobile hamburger navigation
  * 2. Contact form: client-side validation + Formspree submission with feedback
  * No frameworks, no dependencies.

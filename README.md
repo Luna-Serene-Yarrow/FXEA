@@ -1,8 +1,8 @@
-# NovaBridge Tech — Static Website (Cloudflare Pages ready)
+# FXEA — Static Website (Cloudflare Pages ready)
 
 面向海外 FX/CFD 经纪商的 B2B 官网。纯静态多页面，无构建工具、无框架、无后端依赖，整个文件夹可直接上传部署到 **Cloudflare Pages**。
 
-> 公司名 NovaBridge Tech、邮箱、域名等均为占位内容，上线前按下方清单替换。
+> 品牌为 FXEA，Logo 已置于 `assets/logo.png`；域名、邮箱等仍为占位内容，上线前按下方清单替换。
 
 ## 目录结构
 
@@ -24,7 +24,7 @@ broker-site/
 └── assets/
     ├── style.css       # 全站共享样式（含语言切换器与 RTL 适配）
     ├── main.js         # 汉堡导航 + 表单校验/提交（原生 JS，无依赖）
-    ├── favicon.svg     # 站点图标
+    ├── logo.png        # 站点标识（顶栏 Logo + favicon + apple-touch-icon）
     └── images/
         └── og-cover.jpg  # 社交分享封面（og:image）
 ```
@@ -33,7 +33,7 @@ broker-site/
 
 - 5 个语言版本：英文（根目录）、`zh`、`es`、`ja`、`ar`，每语言 5 个页面完全独立，URL 形如 `/ja/crm.html`
 - 页面互链：每页 `<head>` 中都有全套 `hreflang` 标签（含 `x-default`），`sitemap.xml` 同步声明 alternates，搜索引擎可分别收录
-- 语言切换入口在**页脚**（`EN / 中文 / ES / 日本語 / العربية`），跳转到当前页对应的语言版本
+- 语言切换入口有两处：顶栏右上角的「地球图标 + 当前语言」下拉按钮（移动端同样可见），以及页脚的语言链接行；点击后跳到当前页面对应的语言版本
 - 阿拉伯语页面 `<html lang="ar" dir="rtl">`，样式表中已针对 RTL 调整表格对齐与字距
 - 表单提示文案（发送中 / 成功 / 失败）通过表单 `data-msg-*` 属性区分语言，JS 读取后展示
 - 新增语言时：复制一个语言目录，改 `<html lang>`、页面文案与所有 `hreflang`/语言链接即可
@@ -72,9 +72,9 @@ npx serve .
 
 | 位置 | 占位内容 | 改成 |
 |------|----------|------|
-| 全局搜索 `novabridge.example` | 占位域名（canonical / og:url / sitemap.xml / robots.txt / og:image） | 你的真实域名 |
-| 所有页面顶部 / 页脚品牌 | `NovaBridge`、`N` 标识、`NovaBridge Tech (placeholder name)` | 公司名 / Logo |
-| `contact.html` 邮箱 | `sales@novabridge.example`、`support@novabridge.example` | 真实邮箱 |
+| 全局搜索 `fxea.example` | 占位域名（canonical / og:url / sitemap.xml / robots.txt / og:image） | 你的真实域名 |
+| 所有页面顶部 / 页脚品牌 | `FXEA` 文字与 `assets/logo.png` | 正式公司名 / 高清 Logo |
+| `contact.html` 邮箱 | `sales@fxea.example`、`support@fxea.example` | 真实邮箱 |
 | `contact.html` 表单 `action` | `https://formspree.io/f/YOUR_FORM_ID` | 你的 Formspree 表单 ID |
 | 页面 `<title>` / `meta description` | 英文示例文案 | 按定位微调 |
 
