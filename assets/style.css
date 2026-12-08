@@ -524,6 +524,16 @@ footer.site {
 .lang-menu a:hover { background: rgba(34, 211, 238, 0.08); color: var(--text); text-decoration: none; }
 .lang-menu a[aria-current="true"] { color: var(--accent); font-weight: 600; }
 
+/* ---------- Thank-you page ---------- */
+.container.narrow { max-width: 760px; }
+
+.check-mark {
+  width: 68px; height: 68px; margin-inline: auto;
+  display: grid; place-items: center;
+  color: var(--accent);
+}
+.check-mark svg { width: 100%; height: 100%; }
+
 /* ---------- Language switcher ---------- */
 .lang-switch {
   display: flex;

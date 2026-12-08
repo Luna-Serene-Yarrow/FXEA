@@ -95,6 +95,7 @@
         data-msg-sending="Sending your request..." data-msg-success="Thank you. Your demo request has been sent — our team will reply within one business day." data-msg-unconfigured="Form endpoint is not configured yet. Replace YOUR_FORM_ID in the form action with your Formspree form ID."
         data-msg-generic="Something went wrong while sending. Please try again, or email us directly." data-msg-network="Network error — please check your connection and try again.">
         <input type="hidden" name="_subject" value="New demo request from FXEA website" />
+        <input type="hidden" name="_next" value="thank-you.html" />
         <div class="form-row">
           <label for="company">Company / Brokerage name</label>
           <input id="company" name="company" type="text" placeholder="Your company" autocomplete="organization" required minlength="2" />

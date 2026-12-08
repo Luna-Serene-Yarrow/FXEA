@@ -95,6 +95,7 @@
         data-msg-sending="送信中…" data-msg-success="ありがとうございます。デモ依頼を送信しました。1 営業日以内にご連絡します。" data-msg-unconfigured="フォームのエンドポイントが未設定です。action の YOUR_FORM_ID を Formspree のフォーム ID に置き換えてください。"
         data-msg-generic="送信中に問題が発生しました。再試行するか、メールでご連絡ください。" data-msg-network="通信エラーです。接続を確認して再試行してください。">
         <input type="hidden" name="_subject" value="New demo request from FXEA website" />
+        <input type="hidden" name="_next" value="thank-you.html" />
         <div class="form-row">
           <label for="company">会社名 / ブローカー名</label>
           <input id="company" name="company" type="text" placeholder="御社名" autocomplete="organization" required minlength="2" />

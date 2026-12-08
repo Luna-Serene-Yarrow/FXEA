@@ -154,6 +154,9 @@
     })
       .then(function (res) {
         if (res.ok) {
+          // Read _next URL from the hidden input; fall back to <form> action domain default
+          var nextInput = form.querySelector('input[name="_next"]');
+          var nextUrl = nextInput && nextInput.value ? nextInput.value : "";
           form.reset();
           showStatus(
             "success",
@@ -162,6 +165,10 @@
               "Thank you. Your demo request has been sent — our team will reply within one business day."
             )
           );
+          // Localized thank-you page redirect (works across JS fetch + fallback native POST)
+          if (nextUrl) {
+            setTimeout(function () { window.location.href = nextUrl; }, 1500);
+          }
         } else {
           return res.json().catch(function () { return null; }).then(function (data) {
             var fallback = msg(
