@@ -28,6 +28,28 @@ export default {
       );
     }
 
+    if (url.pathname === "/submit-ping") {
+      if (request.method !== "POST") {
+        return text("Use POST here", 405, { allow: "POST" });
+      }
+      // 完全不读取 body：只验证 POST 能否到达 Worker
+      return text("POST OK (body not read)");
+    }
+
+    if (url.pathname === "/submit-raw") {
+      if (request.method !== "POST") {
+        return text("Use POST here", 405, { allow: "POST" });
+      }
+      // 只读原始文本，不解析 formData：用于区分「读 body 失败」与「解析失败」
+      try {
+        const raw = await request.text();
+        return text("POST OK (body bytes: " + raw.length + ")");
+      } catch (err) {
+        console.error("raw body read failed:", err && err.stack ? err.stack : String(err));
+        return text("Body read failed: " + String(err), 500);
+      }
+    }
+
     if (url.pathname === "/submit") {
       if (request.method === "GET") {
         return text("FXEA form endpoint is running");
