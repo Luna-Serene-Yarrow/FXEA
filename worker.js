@@ -19,6 +19,15 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    if (url.pathname === "/healthz") {
+      // 运行时自检：确认 ASSETS 绑定是否真的注入成功
+      const assetsOk = !!(env && env.ASSETS && typeof env.ASSETS.fetch === "function");
+      return new Response(
+        JSON.stringify({ ok: true, assets: assetsOk, method: request.method }),
+        { headers: { "content-type": "application/json; charset=utf-8" } }
+      );
+    }
+
     if (url.pathname === "/submit") {
       if (request.method === "GET") {
         return text("FXEA form endpoint is running");
