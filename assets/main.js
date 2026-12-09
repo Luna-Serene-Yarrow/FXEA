@@ -1,6 +1,7 @@
 /* FXEA — minimal site JS
  * 1. Mobile hamburger navigation
- * 2. Contact form: client-side validation + Formspree submission with feedback
+ * 2. Header language picker
+ * 联系表单走原生 HTML 提交（Cloudflare Worker），此处不拦截。
  * No frameworks, no dependencies.
  */
 (function () {
@@ -97,100 +98,8 @@
     }
   }
 
-  /* ---------- Contact form (Formspree) ---------- */
-  var form = document.getElementById("demo-form");
-  if (!form) return;
-
-  var status = form.querySelector(".form-status");
-  var submitBtn = form.querySelector("button[type='submit']");
-
-  // Localized messages live in data-* attributes so each language page
-  // can supply its own copy; fall back to English when absent.
-  function msg(key, fallback) {
-    return form.dataset[key] || fallback;
-  }
-
-  function showStatus(variant, message) {
-    status.hidden = false;
-    status.dataset.variant = variant;
-    status.textContent = message;
-  }
-
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-
-    // Native validation (required, email format, minlength)
-    if (!form.checkValidity()) {
-      form.reportValidity();
-      return;
-    }
-
-    // Honeypot: bots fill hidden fields; pretend success and stop
-    var gotcha = form.querySelector("#_gotcha");
-    if (gotcha && gotcha.value) {
-      form.reset();
-      return;
-    }
-
-    var action = form.getAttribute("action") || "";
-    if (action.indexOf("YOUR_FORM_ID") !== -1) {
-      showStatus(
-        "error",
-        msg(
-          "msgUnconfigured",
-          "Form endpoint is not configured yet. Replace YOUR_FORM_ID in the form action with your Formspree form ID."
-        )
-      );
-      return;
-    }
-
-    submitBtn.disabled = true;
-    showStatus("info", msg("msgSending", "Sending your request..."));
-
-    fetch(action, {
-      method: "POST",
-      body: new FormData(form),
-      headers: { Accept: "application/json" }
-    })
-      .then(function (res) {
-        if (res.ok) {
-          // Read _next URL from the hidden input; fall back to <form> action domain default
-          var nextInput = form.querySelector('input[name="_next"]');
-          var nextUrl = nextInput && nextInput.value ? nextInput.value : "";
-          form.reset();
-          showStatus(
-            "success",
-            msg(
-              "msgSuccess",
-              "Thank you. Your demo request has been sent — our team will reply within one business day."
-            )
-          );
-          // Localized thank-you page redirect (works across JS fetch + fallback native POST)
-          if (nextUrl) {
-            setTimeout(function () { window.location.href = nextUrl; }, 1500);
-          }
-        } else {
-          return res.json().catch(function () { return null; }).then(function (data) {
-            var fallback = msg(
-              "msgGeneric",
-              "Something went wrong while sending. Please try again, or email us directly."
-            );
-            var msgText =
-              data && data.errors && data.errors.length
-                ? data.errors.map(function (err) { return err.message; }).join(", ")
-                : fallback;
-            showStatus("error", msgText);
-          });
-        }
-      })
-      .catch(function () {
-        showStatus(
-          "error",
-          msg("msgNetwork", "Network error — please check your connection and try again.")
-        );
-      })
-      .finally(function () {
-        submitBtn.disabled = false;
-      });
-  });
+  /* ---------- 联系表单 ----------
+   * 使用原生 HTML 表单提交到 Cloudflare Worker（action + method="POST"），
+   * 由 Worker 处理成功后 302 跳转到 _next 指定的 thank-you.html。
+   * 这里不做 fetch 拦截，避免与原生提交冲突。 */
 })();

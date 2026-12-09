@@ -91,11 +91,9 @@
         </div>
       </div>
 
-      <form id="demo-form" class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST"
-        data-msg-sending="正在发送你的申请……" data-msg-success="感谢！演示申请已发送，我们的团队将在一个工作日内回复。" data-msg-unconfigured="表单端点尚未配置，请将表单 action 中的 YOUR_FORM_ID 替换为你的 Formspree 表单 ID。"
-        data-msg-generic="发送时出现问题，请重试或直接发邮件联系我们。" data-msg-network="网络异常，请检查连接后重试。">
+      <form id="demo-form" class="form" action="https://broken-union-aa7c.i2205604638.workers.dev/submit" method="POST">
         <input type="hidden" name="_subject" value="New demo request from FXEA website" />
-        <input type="hidden" name="_next" value="thank-you.html" />
+        <input type="hidden" name="_next" value="/thank-you.html" />
         <div class="form-row">
           <label for="company">公司 / 经纪商名称</label>
           <input id="company" name="company" type="text" placeholder="你的公司" autocomplete="organization" required minlength="2" />
@@ -126,7 +124,6 @@
           <input id="_gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" />
         </div>
         <button type="submit" class="btn btn-primary btn-block">提交演示申请</button>
-        <p class="form-status" role="status" aria-live="polite" hidden></p>
         <p class="form-note">你的信息仅用于回复本次咨询，我们不会向第三方提供。</p>
       </form>
     </div>

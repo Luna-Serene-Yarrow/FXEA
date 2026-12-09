@@ -91,11 +91,9 @@
         </div>
       </div>
 
-      <form id="demo-form" class="form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST"
-        data-msg-sending="جارٍ إرسال طلبك…" data-msg-success="شكرًا لك. تم إرسال طلب العرض وسيرد فريقنا خلال يوم عمل واحد." data-msg-unconfigured="لم يتم تهيئة نقطة نهاية النموذج. استبدل YOUR_FORM_ID في خاصية action بمعرّف نموذج Formspree."
-        data-msg-generic="حدث خطأ أثناء الإرسال. حاول مرة أخرى أو راسلنا بالبريد." data-msg-network="خطأ في الشبكة — تحقق من اتصالك وحاول مرة أخرى.">
+      <form id="demo-form" class="form" action="https://broken-union-aa7c.i2205604638.workers.dev/submit" method="POST">
         <input type="hidden" name="_subject" value="New demo request from FXEA website" />
-        <input type="hidden" name="_next" value="thank-you.html" />
+        <input type="hidden" name="_next" value="/thank-you.html" />
         <div class="form-row">
           <label for="company">الشركة / اسم الوساطة</label>
           <input id="company" name="company" type="text" placeholder="اسم شركتك" autocomplete="organization" required minlength="2" />
@@ -126,7 +124,6 @@
           <input id="_gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off" />
         </div>
         <button type="submit" class="btn btn-primary btn-block">إرسال طلب العرض</button>
-        <p class="form-status" role="status" aria-live="polite" hidden></p>
         <p class="form-note">تُستخدم بياناتك للرد على هذا الطلب فقط، ولا نشاركها مع أي طرف ثالث.</p>
       </form>
     </div>
