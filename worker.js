@@ -129,6 +129,40 @@ export default {
       );
     }
 
+    if (url.pathname === "/mail-test") {
+      // 临时诊断接口：直接返回 Resend 的原始响应，调试完成后可删除
+      const key = env && env.RESEND_API_KEY;
+      const to = env && env.NOTIFY_TO;
+      if (!key || !to) {
+        return new Response(
+          JSON.stringify({ ok: false, reason: "missing variable", has_key: !!key, has_to: !!to }),
+          { status: 500, headers: { "content-type": "application/json; charset=utf-8" } }
+        );
+      }
+      try {
+        const res = await fetch("https://api.resend.com/emails", {
+          method: "POST",
+          headers: { authorization: "Bearer " + key, "content-type": "application/json" },
+          body: JSON.stringify({
+            from: "FXEA Website <onboarding@resend.dev>",
+            to: [to],
+            subject: "测试邮件 - FXEA Worker",
+            text: "这是一封来自 Cloudflare Worker 的测试邮件，收到即代表通知链路正常。",
+          }),
+        });
+        const bodyText = await res.text();
+        return new Response(
+          JSON.stringify({ ok: res.ok, status: res.status, to: to, body: bodyText.slice(0, 500) }),
+          { headers: { "content-type": "application/json; charset=utf-8" } }
+        );
+      } catch (err) {
+        return new Response(
+          JSON.stringify({ ok: false, reason: "fetch failed", error: String(err) }),
+          { status: 500, headers: { "content-type": "application/json; charset=utf-8" } }
+        );
+      }
+    }
+
     if (url.pathname === "/submit-ping") {
       if (request.method !== "POST") {
         return text("Use POST here", 405, { allow: "POST" });
