@@ -1,0 +1,14 @@
+{
+  // Cloudflare Worker 配置：脚本 + 静态资源（ASSETS 绑定）
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fxea",
+  "main": "worker.js",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    // 站点根目录即资源目录；binding 必须为 ASSETS，worker.js 里用 env.ASSETS.fetch()
+    "directory": "./",
+    "binding": "ASSETS",
+    // 未匹配路径返回站点自带的 404 页面
+    "not_found_handling": "404-page"
+  }
+}

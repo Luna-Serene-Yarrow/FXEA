@@ -1,0 +1,5 @@
+# 不作为静态资源上传的文件
+.git/
+wrangler.jsonc
+worker.js
+README.md
