@@ -1,5 +1,5 @@
 {
-  // Cloudflare Worker 配置：脚本 + 静态资源（ASSETS 绑定）
+  // Cloudflare Worker 配置：脚本 + 静态资源（ASSETS 绑定）+ D1 + 邮件通知
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "fxea",
   "main": "worker.js",
@@ -10,5 +10,24 @@
     "binding": "ASSETS",
     // 未匹配路径返回站点自带的 404 页面
     "not_found_handling": "404-page"
+  },
+  // D1：表单落库。database_id 需替换为控制台创建数据库后显示的 ID
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "fxea-forms",
+      "database_id": "REPLACE_WITH_DATABASE_ID"
+    }
+  ],
+  // 邮件通知：需先在 fxea.dpdns.org 上启用 Email Routing 并验证收件地址
+  "send_email": [
+    {
+      "name": "EMAIL"
+    }
+  ],
+  "vars": {
+    // 新表单提交的收件邮箱（必须是 Email Routing 里已验证的地址）
+    "NOTIFY_TO": "REPLACE_WITH_YOUR_EMAIL",
+    "NOTIFY_FROM": "notifications@fxea.dpdns.org"
   }
 }
