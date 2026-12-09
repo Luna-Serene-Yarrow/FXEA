@@ -11,20 +11,21 @@
     // 未匹配路径返回站点自带的 404 页面
     "not_found_handling": "404-page"
   },
-  // D1：表单落库。database_id 需替换为控制台创建数据库后显示的 ID
+  // D1：表单落库。与控制台已绑定的数据库保持一致
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "fxea-forms",
-      "database_id": "REPLACE_WITH_DATABASE_ID"
+      "database_name": "fxea_leads",
+      "database_id": "e1a5648c-046c-494d-a765-65716798cc52"
     }
   ],
-  // 邮件通知：需先在 fxea.dpdns.org 上启用 Email Routing 并验证收件地址
-  "send_email": [
-    {
-      "name": "EMAIL"
-    }
-  ],
+  // 邮件通知：需先在 fxea.dpdns.org 上启用 Email Routing 并验证收件地址。
+  // Email Routing 验证完成后再取消下面注释，重新部署即可启用。
+  // "send_email": [
+  //   {
+  //     "name": "EMAIL"
+  //   }
+  // ],
   "vars": {
     // 新表单提交的收件邮箱（必须是 Email Routing 里已验证的地址）
     "NOTIFY_TO": "REPLACE_WITH_YOUR_EMAIL",
