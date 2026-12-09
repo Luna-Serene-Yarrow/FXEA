@@ -33,6 +33,17 @@ async function saveToD1(env, row) {
   }
 }
 
+// 表单下拉项的中文名，用于邮件正文
+function interestLabel(value) {
+  const map = {
+    crm: "经纪商 CRM",
+    bridge: "流动性桥接",
+    both: "CRM + 桥接（完整方案）",
+    other: "其他 / 定制需求",
+  };
+  return map[value] || (value || "-");
+}
+
 // 邮件提醒：通过 Resend API 发到管理员邮箱
 // 需要变量 RESEND_API_KEY（Secret）与 NOTIFY_TO（收件邮箱），缺任一项则跳过发信
 async function notifyByEmail(env, row, saved) {
@@ -59,19 +70,19 @@ async function notifyByEmail(env, row, saved) {
         // 未验证自有域名时，Resend 只允许向账号邮箱发送，发件人固定为 onboarding@resend.dev
         from: (env.NOTIFY_FROM || "FXEA Website") + " <onboarding@resend.dev>",
         to: [to],
-        subject: "New demo request - " + (row.company || row.email || "unknown"),
+        subject: "新演示申请 - " + (row.company || row.email || "未知"),
         text: [
-          "Company: " + row.company,
-          "Name: " + row.name,
-          "Email: " + row.email,
-          "Interest: " + row.interest,
+          "公司 / 经纪商：" + (row.company || "-"),
+          "联系人：" + (row.name || "-"),
+          "工作邮箱：" + (row.email || "-"),
+          "感兴趣：" + interestLabel(row.interest),
           "",
-          "Message:",
-          row.message || "(empty)",
+          "需求描述：",
+          row.message || "（未填写）",
           "",
-          "Page: " + row.page,
-          "Country: " + row.country,
-          "Stored in D1: " + (saved ? "yes" : "NO - check Worker logs"),
+          "来源页面：" + (row.page || "-"),
+          "访问地区：" + (row.country || "-"),
+          "已存入数据库：" + (saved ? "是" : "否（请查看 Worker 日志）"),
         ].join("\n"),
       }),
     });
