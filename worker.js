@@ -2,7 +2,7 @@
  * 1. 静态资源：其余路径交给 env.ASSETS 处理
  * 2. /submit：接收联系表单 POST，打印日志后 303 跳转到对应语言的感谢页
  */
-const BASE = "https://fxea.i2205604638.workers.dev";
+const BASE = "https://fxea.dpdns.org";
 const FALLBACK_NEXT = "/thank-you.html";
 
 function text(body, status, extraHeaders) {
@@ -75,7 +75,7 @@ export default {
           err && err.stack ? err.stack : String(err)
         );
         return text(
-          "Sorry, we could not process your request. Please email sales@fxea.example instead.",
+          "Sorry, we could not process your request. Please email sales@fxea.dpdns.org instead.",
           500
         );
       }

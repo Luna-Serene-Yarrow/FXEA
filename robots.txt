@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.fxea.example/sitemap.xml
+Sitemap: https://fxea.dpdns.org/sitemap.xml

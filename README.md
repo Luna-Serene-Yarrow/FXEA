@@ -72,9 +72,9 @@ npx serve .
 
 | 位置 | 占位内容 | 改成 |
 |------|----------|------|
-| 全局搜索 `fxea.example` | 占位域名（canonical / og:url / sitemap.xml / robots.txt / og:image） | 你的真实域名 |
+| 全局搜索 `fxea.dpdns.org` | 占位域名（canonical / og:url / sitemap.xml / robots.txt / og:image） | 你的真实域名 |
 | 所有页面顶部 / 页脚品牌 | `FXEA` 文字与 `assets/logo.png` | 正式公司名 / 高清 Logo |
-| `contact.html` 邮箱 | `sales@fxea.example`、`support@fxea.example` | 真实邮箱 |
+| `contact.html` 邮箱 | `sales@fxea.dpdns.org`、`support@fxea.dpdns.org` | 真实邮箱 |
 | `contact.html` 表单 `action` | `https://formspree.io/f/YOUR_FORM_ID` | 你的 Formspree 表单 ID |
 | 页面 `<title>` / `meta description` | 英文示例文案 | 按定位微调 |
 
