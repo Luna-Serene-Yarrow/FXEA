@@ -5,34 +5,58 @@
 const BASE = "https://fxea.i2205604638.workers.dev";
 const FALLBACK_NEXT = "/thank-you.html";
 
+function text(body, status, extraHeaders) {
+  return new Response(body, {
+    status: status || 200,
+    headers: Object.assign(
+      { "content-type": "text/plain; charset=utf-8" },
+      extraHeaders || {}
+    ),
+  });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
     if (url.pathname === "/submit") {
       if (request.method === "GET") {
-        return new Response("FXEA form endpoint is running", {
-          status: 200,
-          headers: { "content-type": "text/plain; charset=utf-8" },
-        });
+        return text("FXEA form endpoint is running");
       }
 
       if (request.method !== "POST") {
-        return new Response("Method Not Allowed", {
-          status: 405,
-          headers: { allow: "GET, POST" },
-        });
+        return text("Method Not Allowed", 405, { allow: "GET, POST" });
       }
 
-      const form = await request.formData();
-      const data = Object.fromEntries(form.entries());
-      console.log("New demo request:", JSON.stringify(data));
+      try {
+        const form = await request.formData();
+        const data = Object.fromEntries(form.entries());
+        console.log("New demo request:", JSON.stringify(data));
 
-      // 只接受站内相对路径（/ 开头且不是 // 开头），否则回落到默认感谢页
-      const raw = String(form.get("_next") || FALLBACK_NEXT);
-      const next = raw.startsWith("/") && !raw.startsWith("//") ? raw : FALLBACK_NEXT;
+        // 只接受站内相对路径（/ 开头且不是 // 开头），否则回落到默认感谢页
+        const raw = String(form.get("_next") || FALLBACK_NEXT);
+        const next = raw.startsWith("/") && !raw.startsWith("//") ? raw : FALLBACK_NEXT;
 
-      return Response.redirect(new URL(next, BASE).toString(), 303);
+        return Response.redirect(new URL(next, BASE).toString(), 303);
+      } catch (err) {
+        console.error(
+          "submit failed:",
+          err && err.stack ? err.stack : String(err)
+        );
+        return text(
+          "Sorry, we could not process your request. Please email sales@fxea.example instead.",
+          500
+        );
+      }
+    }
+
+    // 绑定缺失时给出可读错误，而不是模糊的 1101
+    if (!env || !env.ASSETS) {
+      console.error("ASSETS binding is missing on this deployment");
+      return text(
+        "FXEA: static asset binding (ASSETS) is not configured for this Worker.",
+        500
+      );
     }
 
     return env.ASSETS.fetch(request);
