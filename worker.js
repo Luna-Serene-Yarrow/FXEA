@@ -33,39 +33,54 @@ async function saveToD1(env, row) {
   }
 }
 
-// 邮件提醒：通过 Email Routing 的 send_email 绑定发到管理员邮箱
+// 邮件提醒：通过 Resend API 发到管理员邮箱
+// 需要变量 RESEND_API_KEY（Secret）与 NOTIFY_TO（收件邮箱），缺任一项则跳过发信
 async function notifyByEmail(env, row, saved) {
+  const key = env && env.RESEND_API_KEY;
   const to = env && env.NOTIFY_TO;
-  const from = (env && env.NOTIFY_FROM) || "notifications@fxea.dpdns.org";
 
-  if (!env || !env.EMAIL) {
-    console.error("send_email binding (EMAIL) is missing");
+  if (!key) {
+    console.error("RESEND_API_KEY is missing, email notification skipped");
     return false;
   }
   if (!to) {
-    console.error("NOTIFY_TO variable is missing");
+    console.error("NOTIFY_TO is missing, email notification skipped");
     return false;
   }
 
   try {
-    await env.EMAIL.send({
-      to,
-      from: { name: "FXEA Website", address: from },
-      subject: "New demo request - " + (row.company || row.email || "unknown"),
-      text: [
-        "Company: " + row.company,
-        "Name: " + row.name,
-        "Email: " + row.email,
-        "Interest: " + row.interest,
-        "",
-        "Message:",
-        row.message || "(empty)",
-        "",
-        "Page: " + row.page,
-        "Country: " + row.country,
-        "Stored in D1: " + (saved ? "yes" : "NO - check Worker logs"),
-      ].join("\n"),
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: {
+        authorization: "Bearer " + key,
+        "content-type": "application/json",
+      },
+      body: JSON.stringify({
+        // 未验证自有域名时，Resend 只允许向账号邮箱发送，发件人固定为 onboarding@resend.dev
+        from: (env.NOTIFY_FROM || "FXEA Website") + " <onboarding@resend.dev>",
+        to: [to],
+        subject: "New demo request - " + (row.company || row.email || "unknown"),
+        text: [
+          "Company: " + row.company,
+          "Name: " + row.name,
+          "Email: " + row.email,
+          "Interest: " + row.interest,
+          "",
+          "Message:",
+          row.message || "(empty)",
+          "",
+          "Page: " + row.page,
+          "Country: " + row.country,
+          "Stored in D1: " + (saved ? "yes" : "NO - check Worker logs"),
+        ].join("\n"),
+      }),
     });
+
+    if (!res.ok) {
+      const detail = await res.text();
+      console.error("resend failed:", res.status, detail.slice(0, 300));
+      return false;
+    }
     return true;
   } catch (err) {
     console.error("email send failed:", err && err.stack ? err.stack : String(err));
@@ -95,7 +110,7 @@ export default {
           ok: true,
           assets: assetsOk,
           db: !!(env && env.DB),
-          email: !!(env && env.EMAIL),
+          email: !!(env && env.RESEND_API_KEY),
           notify_to: !!(env && env.NOTIFY_TO),
           method: request.method,
         }),

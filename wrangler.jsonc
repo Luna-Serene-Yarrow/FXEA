@@ -19,16 +19,11 @@
       "database_id": "e1a5648c-046c-494d-a765-65716798cc52"
     }
   ],
-  // 邮件通知：需先在 fxea.dpdns.org 上启用 Email Routing 并验证收件地址。
-  // Email Routing 验证完成后再取消下面注释，重新部署即可启用。
-  // "send_email": [
-  //   {
-  //     "name": "EMAIL"
-  //   }
-  // ],
+  // 邮件通知：通过 Resend API 发送，无需 send_email 绑定。
+  // 需在 Worker 控制台新增两个变量：
+  //   RESEND_API_KEY（类型 Secret，值为 Resend 的 API Key）
+  //   NOTIFY_TO（类型 Text，值为你的收件邮箱）
   "vars": {
-    // 新表单提交的收件邮箱（必须是 Email Routing 里已验证的地址）
-    "NOTIFY_TO": "REPLACE_WITH_YOUR_EMAIL",
-    "NOTIFY_FROM": "notifications@fxea.dpdns.org"
+    "NOTIFY_FROM": "FXEA Website"
   }
 }
